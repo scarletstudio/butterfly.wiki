@@ -44,7 +44,7 @@ run prefect-agent
 - Click on the run button on the tab at the top of the page
 - Enter these parameters:
   - community (string) = demo
-  - engine (string) = combined
+  - engine (string) = main
   - force (boolean) = false
   - release (string) = 2022-04-17
 - Click on the run button in the bottom of the page
