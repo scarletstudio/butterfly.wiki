@@ -6,13 +6,7 @@
 - Find the starter code mentioned in that issue
 - Update your code in the starter function:
 
-Right now your function probably does not do much:
-
-```py
-pass
-```
-
-Change that to log a message (replace `YOUR_NAME` with your name):
+Right now your function probably does not do much. Update the function body to log a message (replace `YOUR_NAME` with your name):
 
 ```python
 inp.logger.info("YOUR_NAME was here!")
@@ -21,28 +15,18 @@ inp.logger.info("YOUR_NAME was here!")
 ### Step 2. Confirm that it worked
 
 - Go to the terminal in GitPod that is running your Python virtual environment
-  - It should be the third terminal on the list on the right-hand side
-  - The command like should have a prefix `(.venv)`
-- Launch Prefect dashboard to run our offline pipelines:
+  - It should be the last terminal on the list on the right-hand side
+  - The command line should have a prefix `(.venv)`
+- Open Prefect dashboard to run our offline pipelines:
 
 ```bash
-run prefect-dashboard
+run dash
 ```
 
-- Wait for the command to finish, then copy the URL it outputs at the end
-- Open the Prefect dashboard running on port 8080 of your GitPod
-- Paste the URL you copied into the text box that the page asks for
-- Wait for the default tenant to load, then click the select button
-- Return to your GitPod terminal and start a Prefect agent to run pipelines:
-
-```bash
-run prefect-agent
-```
-
-- Go to the Prefect dashboard, click on flows
+- In Prefect dashboard, click on flows
 - Click on the matching flow
 - Click on the run button on the tab at the top of the page
-- Enter these parameters:
+- Use these parameters (they should be filled in by default):
   - community (string) = demo
   - engine (string) = main
   - force (boolean) = false
@@ -50,7 +34,6 @@ run prefect-agent
 - Click on the run button in the bottom of the page
 - When the run completes, go to the logging tab and find your message
 - Take a screenshot of the dashboard showing your message
-- Return to your GitPod terminal, use ctrl + c in the terminal to stop the agent
 
 ### Step 3: Commit your change
 
