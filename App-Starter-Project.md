@@ -20,10 +20,10 @@ return <p>YOUR_NAME was here!<p/>
 
 ### Step 2. Confirm that it worked
 
-- Run Storybook to view our app components:
+- Open Storybook to view our app components:
 
 ```bash
-run storybook
+run book
 ```
 
 - Find the Storybook page for your component
