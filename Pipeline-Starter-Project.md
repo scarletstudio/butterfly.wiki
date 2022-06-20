@@ -27,10 +27,10 @@ run dash
 - Click on the matching flow
 - Click on the run button on the tab at the top of the page
 - Use these parameters (they should be filled in by default):
-  - community (string) = demo
-  - engine (string) = main
-  - force (boolean) = false
-  - release (string) = 2022-04-17
+  - `community` (string) = `demo`
+  - `engine` (string) = `main`
+  - `force` (boolean) = `false`
+  - `release` (string) = `2022-04-17`
 - Click on the run button in the bottom of the page
 - When the run completes, go to the logging tab and find your message
 - Take a screenshot of the dashboard showing your message
